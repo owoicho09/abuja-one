@@ -9,8 +9,8 @@ const _playfair = Playfair_Display({ subsets: ["latin"], variable: "--font-playf
 const _dmSans = DM_Sans({ subsets: ["latin"], variable: "--font-dm-sans" });
 
 export const metadata: Metadata = {
-  title: 'Abuja One Shop Apartments - Premium Serviced Apartments in Jahi',
-  description: 'Fully furnished luxury serviced apartments and shortlets in Jahi, Abuja. Book your refined stay in the heart of Abuja with world-class amenities.',
+  title: 'Apo 4 bedroom shortlet Apartments - Premium Serviced Apartments in Apo',
+  description: 'Fully furnished luxury serviced apartments and shortlets in Apo, Abuja. Book your refined stay in the heart of Abuja with world-class amenities.',
   generator: 'v0.app',
   icons: {
     icon: [

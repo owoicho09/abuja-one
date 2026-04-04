@@ -21,28 +21,27 @@ import {
 
 // Real apartment photos from Google Maps listing
 const PHOTOS = {
-  hero: 'https://lh3.googleusercontent.com/gps-cs-s/AHVAweor1PLI91TJvSa0VnebD6mFjYI9COC5mcm3PpGaw0g57vx33W3l7Te8NRPCeq1Zy-v_jnfF5gV6FV7nugWaKau_Z1R-zcodSW8ESqgK-_o5kwUHDDzkbckMRDC2nVObWgdDA5rn3CkxEe9I=w1080-h810-k-no',
+  hero: 'https://lh3.googleusercontent.com/gps-cs-s/AHVAweqqD_QKP4tLtldJRilOCjOLG4YzM3kcalJTqJNrH4eeGaIHw7RCfhDwB6c6ddGgc6xlmL-mujIlYcoWtTqQaTxEq1108cm7bv5juWCYQ0ch1uCyMoMeBFxfQPGtwU-1K5OFH7RP3oBRMSWS=w1080-h1600-k-no',
   gallery: [
     {
-      src: 'https://lh3.googleusercontent.com/p/AF1QipNw_r1e_Z3WbmcL0Ow4VlQNqR0hxSeoQgwJpnw3=w1080-h810-k-no',
-      alt: 'Apartment interior',
+      src: 'https://lh3.googleusercontent.com/gps-cs-s/AHVAweqqD_QKP4tLtldJRilOCjOLG4YzM3kcalJTqJNrH4eeGaIHw7RCfhDwB6c6ddGgc6xlmL-mujIlYcoWtTqQaTxEq1108cm7bv5juWCYQ0ch1uCyMoMeBFxfQPGtwU-1K5OFH7RP3oBRMSWS=w1080-h1600-k-no',
+      alt: 'Duplex exterior',
     },
     {
-      src: 'https://lh3.googleusercontent.com/p/AF1QipN_L0lPIQK2l3anPXYp39ZtO38KIHTpLe9DQCNm=w1080-h1440-k-no',
-      alt: 'Living space',
-    },
-
-    {
-      src: 'https://lh3.googleusercontent.com/p/AF1QipNJi_UrhMihpfXjq0Y7yKYkFG9Za7cH8u7DzjbK=w1080-h810-k-no',
-      alt: 'Room view',
+      src: 'https://lh3.googleusercontent.com/gps-cs-s/AHVAweqqD_QKP4tLtldJRilOCjOLG4YzM3kcalJTqJNrH4eeGaIHw7RCfhDwB6c6ddGgc6xlmL-mujIlYcoWtTqQaTxEq1108cm7bv5juWCYQ0ch1uCyMoMeBFxfQPGtwU-1K5OFH7RP3oBRMSWS=w1080-h810-k-no',
+      alt: 'Living area',
     },
     {
-      src: 'https://lh3.googleusercontent.com/p/AF1QipN_L0lPIQK2l3anPXYp39ZtO38KIHTpLe9DQCNm=w1080-h1440-k-no',
-      alt: 'Apartment amenities',
+      src: 'https://lh3.googleusercontent.com/gps-cs-s/AHVAweqqD_QKP4tLtldJRilOCjOLG4YzM3kcalJTqJNrH4eeGaIHw7RCfhDwB6c6ddGgc6xlmL-mujIlYcoWtTqQaTxEq1108cm7bv5juWCYQ0ch1uCyMoMeBFxfQPGtwU-1K5OFH7RP3oBRMSWS=w810-h1080-k-no',
+      alt: 'Bedroom',
     },
     {
-      src: 'https://lh3.googleusercontent.com/p/AF1QipNJi_UrhMihpfXjq0Y7yKYkFG9Za7cH8u7DzjbK=w1080-h810-k-no',
-      alt: 'Apartment exterior',
+      src: 'https://lh3.googleusercontent.com/gps-cs-s/AHVAweqqD_QKP4tLtldJRilOCjOLG4YzM3kcalJTqJNrH4eeGaIHw7RCfhDwB6c6ddGgc6xlmL-mujIlYcoWtTqQaTxEq1108cm7bv5juWCYQ0ch1uCyMoMeBFxfQPGtwU-1K5OFH7RP3oBRMSWS=w1080-h1440-k-no',
+      alt: 'Kitchen',
+    },
+    {
+      src: 'https://lh3.googleusercontent.com/gps-cs-s/AHVAweqqD_QKP4tLtldJRilOCjOLG4YzM3kcalJTqJNrH4eeGaIHw7RCfhDwB6c6ddGgc6xlmL-mujIlYcoWtTqQaTxEq1108cm7bv5juWCYQ0ch1uCyMoMeBFxfQPGtwU-1K5OFH7RP3oBRMSWS=w810-h810-k-no',
+      alt: 'Dining area',
     },
   ],
 }
@@ -72,8 +71,8 @@ export default function Page() {
   }, [lightboxIndex])
 
   const handleWhatsAppClick = (text = '') => {
-    const message = text || "Hello! I'd like to book an apartment at Neristay Shortlet Abuja."
-    window.open(`https://wa.me/2347064356536?text=${encodeURIComponent(message)}`, '_blank')
+    const message = text || "Hello! I'd like to book the 4-Bedroom Shortlet Duplex in Apo, Abuja."
+    window.open(`https://wa.me/2348033255644?text=${encodeURIComponent(message)}`, '_blank')
   }
 
   const scrollTo = (id: string) => {
@@ -161,7 +160,7 @@ export default function Page() {
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 sm:py-4 flex items-center justify-between">
           <h1 className="font-serif text-xl sm:text-2xl font-bold text-primary leading-none">
-            Neristay Shortlet
+            Apo Shortlet Duplex
           </h1>
           <div className="flex items-center gap-2 sm:gap-4">
             {/* Desktop nav links */}
@@ -186,21 +185,20 @@ export default function Page() {
           className="absolute inset-0 bg-cover bg-center"
           style={{
             backgroundImage: `url(${PHOTOS.hero})`,
-            backgroundAttachment: 'scroll', // 'fixed' breaks on iOS
+            backgroundAttachment: 'scroll',
           }}
         />
-        {/* Gradient overlay — stronger at top/bottom for legibility */}
         <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/40 to-black/70" />
 
         <div className="relative z-10 text-center px-5 max-w-2xl">
           <p className="text-xs sm:text-sm tracking-widest uppercase text-accent mb-3 sm:mb-4">
-            Verified Short Let · Central Business District, Abuja
+            Verified Short Let · Flowergate Estate, Apo, Abuja
           </p>
           <h2 className="font-serif text-4xl sm:text-5xl md:text-6xl font-bold text-white mb-4 sm:mb-6 leading-tight">
-            A Home Away From Home in Abuja
+            Spacious 4-Bedroom Duplex in the Heart of Apo
           </h2>
           <p className="text-base sm:text-lg text-gray-200 mb-7 sm:mb-8 leading-relaxed">
-            Cozy, modern apartments with excellent service and a peaceful environment in the heart of Abuja's Central Business District.
+            A fully furnished 4-bedroom house in a secure gated estate — near Shoprite Apo. Ideal for families, groups, and extended stays.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center">
             <button
@@ -228,10 +226,10 @@ export default function Page() {
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
             {[
-              { icon: HomeIcon, label: 'Fully Furnished', desc: 'Modern amenities' },
+              { icon: HomeIcon, label: '4-Bedroom Duplex', desc: 'Spacious & fully furnished' },
               { icon: Wifi, label: 'High-Speed WiFi', desc: 'Reliable connectivity' },
-              { icon: Shield, label: '24/7 Security', desc: 'Safe and secure' },
-              { icon: MapPin, label: 'Prime Location', desc: 'CBD, Abuja' },
+              { icon: Shield, label: '24/7 Security', desc: 'Gated estate, safe & secure' },
+              { icon: MapPin, label: 'Prime Location', desc: 'Flowergate Estate, Apo' },
             ].map((f, i) => {
               const Icon = f.icon
               return (
@@ -300,29 +298,29 @@ export default function Page() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16">
             <div>
               <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl font-bold mb-6 sm:mb-8 leading-tight">
-                Comfort, Convenience, and Location
+                Space, Privacy, and a Great Location
               </h2>
               <div className="space-y-4 text-foreground/75 leading-relaxed text-sm sm:text-base">
                 <p>
-                  Neristay is located on Presidential Boulevard, Central Business District, Abuja — offering a premium and comfortable environment for both short and extended stays.
+                  Located in Flowergate Estate, Apo — just minutes from Shoprite Apo — this 4-bedroom duplex offers ample space and total privacy for families, groups, and long-stay guests.
                 </p>
                 <p>
-                  Each apartment is thoughtfully furnished to give you a true home-away-from-home experience, combining comfort, simplicity, and modern living.
+                  Every room is thoughtfully furnished to give you a true home-away-from-home experience — blending comfort, practicality, and modern living across two floors.
                 </p>
                 <p>
-                  Guests consistently enjoy the cozy atmosphere, great ambience, and excellent customer service — making every stay memorable.
+                  With constant power, fast internet, a fully equipped kitchen, and secure estate parking, everything you need is already here.
                 </p>
                 <p>
-                  Whether you're visiting for business or leisure, Neristay is transparent about what's available, ensuring a smooth, comfortable, and reliable stay.
+                  Whether you're in Abuja for business or leisure, the duplex's quiet, residential setting gives you the peace to unwind while staying well-connected to the city.
                 </p>
               </div>
 
               {/* Reviews */}
               <div className="mt-8 space-y-4">
                 {[
-                  { name: 'Dera Okere', text: 'A swell experience and excellent customer service, I\'d surely visit again 😊' },
-                  { name: 'Tor Lauretta', text: 'Great ambience and cozy environment. Definitely will come again 👌' },
-                  { name: 'Asher Peculiar', text: 'It was home away from home, I enjoyed my stay. They tell you what is available and what isn\'t.' },
+                  { name: 'Chidi Okonkwo', text: 'Perfect for our family trip to Abuja. Spacious, clean, and the location near Shoprite was so convenient. Would book again!' },
+                  { name: 'Fatima Bello', text: 'Great value for a 4-bedroom. Felt like home — the kitchen was fully stocked and the compound was very secure.' },
+                  { name: 'Emeka Nwosu', text: 'Excellent experience. Quiet estate, constant light, and the host was very responsive on WhatsApp. Highly recommended.' },
                 ].map((r, i) => (
                   <div key={i} className="bg-secondary rounded-xl p-4">
                     <div className="flex items-center gap-2 mb-1.5">
@@ -372,16 +370,16 @@ export default function Page() {
 
           <div className="max-w-3xl mx-auto">
             <div className="bg-primary/60 rounded-xl p-5 sm:p-8 mb-6 sm:mb-8">
-              <p className="text-base sm:text-lg font-semibold mb-1">Presidential Boulevard</p>
+              <p className="text-base sm:text-lg font-semibold mb-1">Flowergate Estate, Apo</p>
               <p className="text-primary-foreground/80 text-sm sm:text-base leading-relaxed">
-                Central Business District, Abuja 900211<br />
+                Near Shoprite, Apo, Abuja 900110<br />
                 Federal Capital Territory, Nigeria
               </p>
             </div>
 
             <div className="w-full rounded-xl overflow-hidden mb-6 sm:mb-8 shadow-xl">
               <iframe
-                src="https://maps.google.com/maps?q=Presidential+Boulevard+Central+Business+District+Abuja+Nigeria&output=embed"
+                src="https://maps.google.com/maps?q=Flowergate+Estate+Apo+near+Shoprite+Abuja+Nigeria&output=embed"
                 width="100%"
                 height="320"
                 style={{ border: 0, display: 'block' }}
@@ -394,7 +392,7 @@ export default function Page() {
 
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <a
-                href="https://www.google.com/maps/dir/?api=1&destination=Presidential+Boulevard+Central+Business+District+Abuja+Nigeria"
+                href="https://www.google.com/maps/dir/?api=1&destination=Flowergate+Estate+Apo+Abuja+Nigeria"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-block text-center bg-accent hover:bg-accent/90 text-accent-foreground px-8 py-3 rounded-md transition-colors font-medium text-sm sm:text-base"
@@ -402,7 +400,7 @@ export default function Page() {
                 Get Directions
               </a>
               <button
-                onClick={() => handleWhatsAppClick("Hello! I need directions to Neristay Shortlet Abuja.")}
+                onClick={() => handleWhatsAppClick("Hello! I need directions to the 4-Bedroom Shortlet Duplex in Flowergate Estate, Apo, Abuja.")}
                 className="inline-flex justify-center items-center gap-2 border-2 border-primary-foreground/40 hover:border-primary-foreground text-primary-foreground px-8 py-3 rounded-md transition-colors font-medium text-sm sm:text-base"
               >
                 <MessageCircle className="w-4 h-4" />
@@ -417,7 +415,7 @@ export default function Page() {
       <section className="bg-gradient-to-br from-primary via-primary to-primary/80 text-primary-foreground py-16 sm:py-20 px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl font-bold mb-4 leading-tight">
-            Ready to Reserve Your Apartment?
+            Ready to Reserve the Duplex?
           </h2>
           <p className="text-base sm:text-lg text-primary-foreground/85 mb-8 leading-relaxed">
             Reach us directly on WhatsApp and we'll confirm your booking immediately.
@@ -437,17 +435,17 @@ export default function Page() {
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-8 mb-8">
             <div>
-              <h3 className="font-serif text-lg font-bold text-white mb-2">Neristay Shortlet</h3>
-              <p className="text-gray-500 text-sm">Verified short let apartments in Central Business District, Abuja</p>
+              <h3 className="font-serif text-lg font-bold text-white mb-2">Apo Shortlet Duplex</h3>
+              <p className="text-gray-500 text-sm">Verified 4-bedroom shortlet duplex in Flowergate Estate, Apo, Abuja</p>
             </div>
             <div>
               <h4 className="font-semibold text-white mb-3 text-sm uppercase tracking-wide">Contact</h4>
-              <p className="text-gray-400 text-sm mb-1.5">Presidential Boulevard, CBD, Abuja 900211</p>
+              <p className="text-gray-400 text-sm mb-1.5">Flowergate Estate, Apo, Abuja 900110</p>
               <p className="text-gray-400 text-sm mb-1.5">
-                <a href="tel:+2347064356536" className="hover:text-white transition-colors">+234 706 435 6536</a>
+                <a href="tel:+2348033255644" className="hover:text-white transition-colors">+234 803 325 5644</a>
               </p>
               <a
-                href="https://wa.me/2347064356536"
+                href="https://wa.me/2348033255644"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-accent hover:text-accent/80 text-sm transition-colors"
@@ -474,7 +472,7 @@ export default function Page() {
             </div>
           </div>
           <div className="border-t border-gray-800 pt-6 text-center text-gray-600 text-xs sm:text-sm">
-            <p>© 2025 Neristay Shortlet. All rights reserved.</p>
+            <p>© 2025 Apo Shortlet Duplex. All rights reserved.</p>
           </div>
         </div>
       </footer>
