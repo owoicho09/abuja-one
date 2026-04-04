@@ -21,34 +21,36 @@ import {
 
 // Real apartment photos from Google Maps listing
 const PHOTOS = {
-  hero: 'https://lh3.googleusercontent.com/p/AF1QipMGb0e-6R3IOKi7IDaBQqai3WGdyhwjYyR_CDEM=w1080-h1080-k-no',
+  hero: 'https://lh3.googleusercontent.com/p/AF1QipNw_r1e_Z3WbmcL0Ow4VlQNqR0hxSeoQgwJpnw3=w1080-h810-k-no',
   gallery: [
     {
-      src: 'https://lh3.googleusercontent.com/p/AF1QipNIMWKrZacTuCp8kZ0bJX5qGkr2O4KSKhtT9BLg=w1080-h1440-k-no',
+      src: 'https://lh3.googleusercontent.com/p/AF1QipN_L0lPIQK2l3anPXYp39ZtO38KIHTpLe9DQCNm=w1080-h1440-k-no',
       alt: 'Apartment interior',
     },
     {
-      src: 'https://lh3.googleusercontent.com/p/AF1QipPkggfwwKF5iD3WmwgkuyDXLdUt-l1CLhfG_x_c=w1080-h810-k-no',
+      src: 'https://lh3.googleusercontent.com/p/AF1QipPrNhtDjcs9KiF4eYpVVbuGmYSyRuh7tM80RwIb=w1080-h1440-k-no',
       alt: 'Living space',
     },
     {
-      src: 'https://lh3.googleusercontent.com/p/AF1QipMqgnklDipLpPHJ8pQqF7ioR7Hdl_iEuQeD11Xj=w1080-h1440-k-no',
+      src: 'https://lh3.googleusercontent.com/p/AF1QipNJi_UrhMihpfXjq0Y7yKYkFG9Za7cH8u7DzjbK=w1080-h810-k-no',
       alt: 'Bedroom',
     },
     {
-      src: 'https://lh3.googleusercontent.com/p/AF1QipMdNgyOZljT1mcMfnhpw57ieCdK2abU46x_I3NB=w1080-h1436-k-no',
+      src: 'https://lh3.googleusercontent.com/p/AF1QipNw_r1e_Z3WbmcL0Ow4VlQNqR0hxSeoQgwJpnw3=w1080-h810-k-no',
       alt: 'Room view',
     },
     {
-      src: 'https://lh3.googleusercontent.com/p/AF1QipNHTtzmt7UmLVhsRkSiDzAlKtt4_1AU0yBFcqYv=w1080-h1436-k-no',
+      src: 'https://lh3.googleusercontent.com/p/AF1QipN_L0lPIQK2l3anPXYp39ZtO38KIHTpLe9DQCNm=w1080-h1440-k-no',
       alt: 'Apartment amenities',
     },
     {
-      src: 'https://lh3.googleusercontent.com/p/AF1QipMt5B8z-Haok_IWTgp7DKF4avuhnQfe7Psl7JZM=w1080-h1080-k-no',
+      src: 'https://lh3.googleusercontent.com/p/AF1QipNJi_UrhMihpfXjq0Y7yKYkFG9Za7cH8u7DzjbK=w1080-h810-k-no',
       alt: 'Apartment exterior',
     },
   ],
 }
+
+
 
 export default function Page() {
   const [isScrolled, setIsScrolled] = useState(false)
@@ -73,8 +75,8 @@ export default function Page() {
   }, [lightboxIndex])
 
   const handleWhatsAppClick = (text = '') => {
-    const message = text || "Hello! I'd like to book an apartment at Abuja One Shop."
-    window.open(`https://wa.me/2349078388447?text=${encodeURIComponent(message)}`, '_blank')
+    const message = text || "Hello! I'd like to book an apartment at Ilham Suites Shortlet."
+    window.open(`https://wa.me/2348185200147?text=${encodeURIComponent(message)}`, '_blank')
   }
 
   const scrollTo = (id: string) => {
@@ -162,7 +164,7 @@ export default function Page() {
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 sm:py-4 flex items-center justify-between">
           <h1 className="font-serif text-xl sm:text-2xl font-bold text-primary leading-none">
-            Abuja One Shop
+            Ilham Suites Shortlet
           </h1>
           <div className="flex items-center gap-2 sm:gap-4">
             {/* Desktop nav links */}
@@ -195,13 +197,13 @@ export default function Page() {
 
         <div className="relative z-10 text-center px-5 max-w-2xl">
           <p className="text-xs sm:text-sm tracking-widest uppercase text-accent mb-3 sm:mb-4">
-            Serviced Apartments & Shortlets — Jahi, Abuja
+            Serviced Apartment · 5.0 ★ · Gudu, Abuja
           </p>
           <h2 className="font-serif text-4xl sm:text-5xl md:text-6xl font-bold text-white mb-4 sm:mb-6 leading-tight">
-            A Refined Stay in the Heart of Abuja
+            A Home Away From Home in Abuja
           </h2>
           <p className="text-base sm:text-lg text-gray-200 mb-7 sm:mb-8 leading-relaxed">
-            Fully furnished apartments available for short and extended stays.
+            Cozy, modern apartments with excellent service and a peaceful environment in the heart of Gudu.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center">
             <button
@@ -232,7 +234,7 @@ export default function Page() {
               { icon: HomeIcon, label: 'Fully Furnished', desc: 'Modern amenities' },
               { icon: Wifi, label: 'High-Speed WiFi', desc: 'Reliable connectivity' },
               { icon: Shield, label: '24/7 Security', desc: 'Safe and secure' },
-              { icon: MapPin, label: 'Prime Location', desc: 'Jahi, Abuja' },
+              { icon: MapPin, label: 'Prime Location', desc: 'Gudu, Abuja' },
             ].map((f, i) => {
               const Icon = f.icon
               return (
@@ -305,15 +307,36 @@ export default function Page() {
               </h2>
               <div className="space-y-4 text-foreground/75 leading-relaxed text-sm sm:text-base">
                 <p>
-                  Abuja One Shop Apartments is ideally situated in the heart of Jahi, one of Abuja's most vibrant and sought-after locations. Close to Gilmore shopping centre and easily accessible from Kubwa Express Road, our properties offer the perfect blend of luxury and convenience.
+                  Ilham Suites Shortlet is located in Lubell Cherryview Estate 1, Gudu, Abuja — offering a calm and comfortable environment for both short and extended stays.
                 </p>
                 <p>
-                  Each apartment is fully furnished with premium fixtures and fittings, designed to provide you with a home-like experience without compromising on elegance. Whether you're visiting for business or leisure, we ensure your stay is nothing short of exceptional.
+                  Each apartment is thoughtfully furnished to give you a true home-away-from-home experience, combining comfort, simplicity, and modern living.
                 </p>
                 <p>
-                  Our dedicated team is committed to providing world-class service, attention to detail, and personalised support throughout your reservation.
+                  Guests consistently enjoy the cozy atmosphere, great ambience, and excellent customer service — making every stay memorable. Rated 5.0 ★ by all our guests.
+                </p>
+                <p>
+                  Whether you're visiting for business or leisure, Ilham Suites is transparent about what's available, ensuring a smooth, comfortable, and reliable stay.
                 </p>
               </div>
+
+              {/* Reviews */}
+              <div className="mt-8 space-y-4">
+                {[
+                  { name: 'Dera Okere', text: 'A swell experience and excellent customer service, I\'d surely visit again 😊' },
+                  { name: 'Tor Lauretta', text: 'Great ambience and cozy environment. Definitely will come again 👌' },
+                  { name: 'Asher Peculiar', text: 'It was home away from home, I enjoyed my stay. They tell you what is available and what isn\'t.' },
+                ].map((r, i) => (
+                  <div key={i} className="bg-secondary rounded-xl p-4">
+                    <div className="flex items-center gap-2 mb-1.5">
+                      <span className="font-semibold text-sm">{r.name}</span>
+                      <span className="text-accent text-xs">★★★★★</span>
+                    </div>
+                    <p className="text-foreground/70 text-sm leading-relaxed">"{r.text}"</p>
+                  </div>
+                ))}
+              </div>
+
               <button
                 onClick={() => handleWhatsAppClick()}
                 className="mt-8 inline-flex items-center gap-2 bg-accent hover:bg-accent/90 text-accent-foreground px-6 py-3 rounded-md transition-colors font-medium text-sm sm:text-base"
@@ -352,17 +375,16 @@ export default function Page() {
 
           <div className="max-w-3xl mx-auto">
             <div className="bg-primary/60 rounded-xl p-5 sm:p-8 mb-6 sm:mb-8">
-              <p className="text-base sm:text-lg font-semibold mb-1">Jahi by Gilmore</p>
+              <p className="text-base sm:text-lg font-semibold mb-1">Lubell Cherryview Estate 1</p>
               <p className="text-primary-foreground/80 text-sm sm:text-base leading-relaxed">
-                Off Kubwa Express Road<br />
-                Abuja 900002<br />
+                Gudu, Abuja 900110<br />
                 Federal Capital Territory, Nigeria
               </p>
             </div>
 
             <div className="w-full rounded-xl overflow-hidden mb-6 sm:mb-8 shadow-xl">
               <iframe
-                src="https://maps.google.com/maps?q=Jahi+by+Gilmore+Kubwa+Express+Road+Abuja+Nigeria&output=embed"
+                src="https://maps.google.com/maps?q=Lubell+Cherryview+Estate+Gudu+Abuja+Nigeria&output=embed"
                 width="100%"
                 height="320"
                 style={{ border: 0, display: 'block' }}
@@ -375,7 +397,7 @@ export default function Page() {
 
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <a
-                href="https://www.google.com/maps/dir/?api=1&destination=Jahi+Gilmore+Kubwa+Express+Road+Abuja+Nigeria"
+                href="https://www.google.com/maps/dir/?api=1&destination=Lubell+Cherryview+Estate+Gudu+Abuja+Nigeria"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-block text-center bg-accent hover:bg-accent/90 text-accent-foreground px-8 py-3 rounded-md transition-colors font-medium text-sm sm:text-base"
@@ -383,7 +405,7 @@ export default function Page() {
                 Get Directions
               </a>
               <button
-                onClick={() => handleWhatsAppClick("Hello! I need directions to Abuja One Shop Apartments.")}
+                onClick={() => handleWhatsAppClick("Hello! I need directions to Ilham Suites Shortlet.")}
                 className="inline-flex justify-center items-center gap-2 border-2 border-primary-foreground/40 hover:border-primary-foreground text-primary-foreground px-8 py-3 rounded-md transition-colors font-medium text-sm sm:text-base"
               >
                 <MessageCircle className="w-4 h-4" />
@@ -418,17 +440,17 @@ export default function Page() {
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-8 mb-8">
             <div>
-              <h3 className="font-serif text-lg font-bold text-white mb-2">Abuja One Shop</h3>
-              <p className="text-gray-500 text-sm">Premium serviced apartments in Jahi, Abuja</p>
+              <h3 className="font-serif text-lg font-bold text-white mb-2">Ilham Suites Shortlet</h3>
+              <p className="text-gray-500 text-sm">Premium serviced apartments in Gudu, Abuja</p>
             </div>
             <div>
               <h4 className="font-semibold text-white mb-3 text-sm uppercase tracking-wide">Contact</h4>
-              <p className="text-gray-400 text-sm mb-1.5">Jahi by Gilmore, Kubwa Express Road</p>
+              <p className="text-gray-400 text-sm mb-1.5">Lubell Cherryview Estate 1, Gudu, Abuja</p>
               <p className="text-gray-400 text-sm mb-1.5">
-                <a href="tel:+2349078388447" className="hover:text-white transition-colors">+234 907 838 8447</a>
+                <a href="tel:+2348185200147" className="hover:text-white transition-colors">+234 818 520 0147</a>
               </p>
               <a
-                href="https://wa.me/2349078388447"
+                href="https://wa.me/2348185200147"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-accent hover:text-accent/80 text-sm transition-colors"
@@ -455,7 +477,7 @@ export default function Page() {
             </div>
           </div>
           <div className="border-t border-gray-800 pt-6 text-center text-gray-600 text-xs sm:text-sm">
-            <p>© 2025 Abuja One Shop Apartments. All rights reserved.</p>
+            <p>© 2025 Ilham Suites Shortlet. All rights reserved.</p>
           </div>
         </div>
       </footer>
