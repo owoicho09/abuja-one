@@ -21,22 +21,19 @@ import {
 
 // Real apartment photos from Google Maps listing
 const PHOTOS = {
-  hero: 'https://lh3.googleusercontent.com/p/AF1QipNw_r1e_Z3WbmcL0Ow4VlQNqR0hxSeoQgwJpnw3=w1080-h810-k-no',
+  hero: 'https://lh3.googleusercontent.com/gps-cs-s/AHVAweor1PLI91TJvSa0VnebD6mFjYI9COC5mcm3PpGaw0g57vx33W3l7Te8NRPCeq1Zy-v_jnfF5gV6FV7nugWaKau_Z1R-zcodSW8ESqgK-_o5kwUHDDzkbckMRDC2nVObWgdDA5rn3CkxEe9I=w1080-h810-k-no',
   gallery: [
     {
-      src: 'https://lh3.googleusercontent.com/p/AF1QipN_L0lPIQK2l3anPXYp39ZtO38KIHTpLe9DQCNm=w1080-h1440-k-no',
+      src: 'https://lh3.googleusercontent.com/p/AF1QipNw_r1e_Z3WbmcL0Ow4VlQNqR0hxSeoQgwJpnw3=w1080-h810-k-no',
       alt: 'Apartment interior',
     },
     {
-      src: 'https://lh3.googleusercontent.com/p/AF1QipPrNhtDjcs9KiF4eYpVVbuGmYSyRuh7tM80RwIb=w1080-h1440-k-no',
+      src: 'https://lh3.googleusercontent.com/p/AF1QipN_L0lPIQK2l3anPXYp39ZtO38KIHTpLe9DQCNm=w1080-h1440-k-no',
       alt: 'Living space',
     },
+
     {
       src: 'https://lh3.googleusercontent.com/p/AF1QipNJi_UrhMihpfXjq0Y7yKYkFG9Za7cH8u7DzjbK=w1080-h810-k-no',
-      alt: 'Bedroom',
-    },
-    {
-      src: 'https://lh3.googleusercontent.com/p/AF1QipNw_r1e_Z3WbmcL0Ow4VlQNqR0hxSeoQgwJpnw3=w1080-h810-k-no',
       alt: 'Room view',
     },
     {
@@ -75,8 +72,8 @@ export default function Page() {
   }, [lightboxIndex])
 
   const handleWhatsAppClick = (text = '') => {
-    const message = text || "Hello! I'd like to book an apartment at Ilham Suites Shortlet."
-    window.open(`https://wa.me/2348185200147?text=${encodeURIComponent(message)}`, '_blank')
+    const message = text || "Hello! I'd like to book an apartment at Neristay Shortlet Abuja."
+    window.open(`https://wa.me/2347064356536?text=${encodeURIComponent(message)}`, '_blank')
   }
 
   const scrollTo = (id: string) => {
@@ -164,7 +161,7 @@ export default function Page() {
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 sm:py-4 flex items-center justify-between">
           <h1 className="font-serif text-xl sm:text-2xl font-bold text-primary leading-none">
-            Ilham Suites Shortlet
+            Neristay Shortlet
           </h1>
           <div className="flex items-center gap-2 sm:gap-4">
             {/* Desktop nav links */}
@@ -197,13 +194,13 @@ export default function Page() {
 
         <div className="relative z-10 text-center px-5 max-w-2xl">
           <p className="text-xs sm:text-sm tracking-widest uppercase text-accent mb-3 sm:mb-4">
-            Serviced Apartment · 5.0 ★ · Gudu, Abuja
+            Verified Short Let · Central Business District, Abuja
           </p>
           <h2 className="font-serif text-4xl sm:text-5xl md:text-6xl font-bold text-white mb-4 sm:mb-6 leading-tight">
             A Home Away From Home in Abuja
           </h2>
           <p className="text-base sm:text-lg text-gray-200 mb-7 sm:mb-8 leading-relaxed">
-            Cozy, modern apartments with excellent service and a peaceful environment in the heart of Gudu.
+            Cozy, modern apartments with excellent service and a peaceful environment in the heart of Abuja's Central Business District.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center">
             <button
@@ -234,7 +231,7 @@ export default function Page() {
               { icon: HomeIcon, label: 'Fully Furnished', desc: 'Modern amenities' },
               { icon: Wifi, label: 'High-Speed WiFi', desc: 'Reliable connectivity' },
               { icon: Shield, label: '24/7 Security', desc: 'Safe and secure' },
-              { icon: MapPin, label: 'Prime Location', desc: 'Gudu, Abuja' },
+              { icon: MapPin, label: 'Prime Location', desc: 'CBD, Abuja' },
             ].map((f, i) => {
               const Icon = f.icon
               return (
@@ -307,16 +304,16 @@ export default function Page() {
               </h2>
               <div className="space-y-4 text-foreground/75 leading-relaxed text-sm sm:text-base">
                 <p>
-                  Ilham Suites Shortlet is located in Lubell Cherryview Estate 1, Gudu, Abuja — offering a calm and comfortable environment for both short and extended stays.
+                  Neristay is located on Presidential Boulevard, Central Business District, Abuja — offering a premium and comfortable environment for both short and extended stays.
                 </p>
                 <p>
                   Each apartment is thoughtfully furnished to give you a true home-away-from-home experience, combining comfort, simplicity, and modern living.
                 </p>
                 <p>
-                  Guests consistently enjoy the cozy atmosphere, great ambience, and excellent customer service — making every stay memorable. Rated 5.0 ★ by all our guests.
+                  Guests consistently enjoy the cozy atmosphere, great ambience, and excellent customer service — making every stay memorable.
                 </p>
                 <p>
-                  Whether you're visiting for business or leisure, Ilham Suites is transparent about what's available, ensuring a smooth, comfortable, and reliable stay.
+                  Whether you're visiting for business or leisure, Neristay is transparent about what's available, ensuring a smooth, comfortable, and reliable stay.
                 </p>
               </div>
 
@@ -375,16 +372,16 @@ export default function Page() {
 
           <div className="max-w-3xl mx-auto">
             <div className="bg-primary/60 rounded-xl p-5 sm:p-8 mb-6 sm:mb-8">
-              <p className="text-base sm:text-lg font-semibold mb-1">Lubell Cherryview Estate 1</p>
+              <p className="text-base sm:text-lg font-semibold mb-1">Presidential Boulevard</p>
               <p className="text-primary-foreground/80 text-sm sm:text-base leading-relaxed">
-                Gudu, Abuja 900110<br />
+                Central Business District, Abuja 900211<br />
                 Federal Capital Territory, Nigeria
               </p>
             </div>
 
             <div className="w-full rounded-xl overflow-hidden mb-6 sm:mb-8 shadow-xl">
               <iframe
-                src="https://maps.google.com/maps?q=Lubell+Cherryview+Estate+Gudu+Abuja+Nigeria&output=embed"
+                src="https://maps.google.com/maps?q=Presidential+Boulevard+Central+Business+District+Abuja+Nigeria&output=embed"
                 width="100%"
                 height="320"
                 style={{ border: 0, display: 'block' }}
@@ -397,7 +394,7 @@ export default function Page() {
 
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <a
-                href="https://www.google.com/maps/dir/?api=1&destination=Lubell+Cherryview+Estate+Gudu+Abuja+Nigeria"
+                href="https://www.google.com/maps/dir/?api=1&destination=Presidential+Boulevard+Central+Business+District+Abuja+Nigeria"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-block text-center bg-accent hover:bg-accent/90 text-accent-foreground px-8 py-3 rounded-md transition-colors font-medium text-sm sm:text-base"
@@ -405,7 +402,7 @@ export default function Page() {
                 Get Directions
               </a>
               <button
-                onClick={() => handleWhatsAppClick("Hello! I need directions to Ilham Suites Shortlet.")}
+                onClick={() => handleWhatsAppClick("Hello! I need directions to Neristay Shortlet Abuja.")}
                 className="inline-flex justify-center items-center gap-2 border-2 border-primary-foreground/40 hover:border-primary-foreground text-primary-foreground px-8 py-3 rounded-md transition-colors font-medium text-sm sm:text-base"
               >
                 <MessageCircle className="w-4 h-4" />
@@ -440,17 +437,17 @@ export default function Page() {
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-8 mb-8">
             <div>
-              <h3 className="font-serif text-lg font-bold text-white mb-2">Ilham Suites Shortlet</h3>
-              <p className="text-gray-500 text-sm">Premium serviced apartments in Gudu, Abuja</p>
+              <h3 className="font-serif text-lg font-bold text-white mb-2">Neristay Shortlet</h3>
+              <p className="text-gray-500 text-sm">Verified short let apartments in Central Business District, Abuja</p>
             </div>
             <div>
               <h4 className="font-semibold text-white mb-3 text-sm uppercase tracking-wide">Contact</h4>
-              <p className="text-gray-400 text-sm mb-1.5">Lubell Cherryview Estate 1, Gudu, Abuja</p>
+              <p className="text-gray-400 text-sm mb-1.5">Presidential Boulevard, CBD, Abuja 900211</p>
               <p className="text-gray-400 text-sm mb-1.5">
-                <a href="tel:+2348185200147" className="hover:text-white transition-colors">+234 818 520 0147</a>
+                <a href="tel:+2347064356536" className="hover:text-white transition-colors">+234 706 435 6536</a>
               </p>
               <a
-                href="https://wa.me/2348185200147"
+                href="https://wa.me/2347064356536"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-accent hover:text-accent/80 text-sm transition-colors"
@@ -477,7 +474,7 @@ export default function Page() {
             </div>
           </div>
           <div className="border-t border-gray-800 pt-6 text-center text-gray-600 text-xs sm:text-sm">
-            <p>© 2025 Ilham Suites Shortlet. All rights reserved.</p>
+            <p>© 2025 Neristay Shortlet. All rights reserved.</p>
           </div>
         </div>
       </footer>
