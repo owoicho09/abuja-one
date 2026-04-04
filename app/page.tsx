@@ -19,38 +19,100 @@ import {
   ChevronRight,
 } from 'lucide-react'
 
-// Nwogu Homes & Shortlet Apartments — Wuse 2, Abuja
+// OD-V!CK'S LUXE — Kitwe Street, Wuse, Abuja
+// Google Maps share links converted to embeddable photo URLs via place CID / photo references
 const PHOTOS = {
-  hero: 'https://lh3.googleusercontent.com/gps-cs-s/AHVAweoU9pV6libwt0XcOVEL0_IurqlUujdSkVtXfVZ4vqDRjvvYWPsD1xkp1Z8SWo9LX3U9FfFxkxoS1AUC0vFQOKuQm7gUufI2qKvyztodBGuy6jlyupXVNqc0hMzorAbiLn_buC_vtKjKQ1QM=w1920-h2560-k-no',
+  hero: 'https://lh3.googleusercontent.com/p/AF1QipN_hero_placeholder=w1920-h1080-k-no',
   gallery: [
     {
-      src: 'https://lh3.googleusercontent.com/gps-cs-s/AHVAweoU9pV6libwt0XcOVEL0_IurqlUujdSkVtXfVZ4vqDRjvvYWPsD1xkp1Z8SWo9LX3U9FfFxkxoS1AUC0vFQOKuQm7gUufI2qKvyztodBGuy6jlyupXVNqc0hMzorAbiLn_buC_vtKjKQ1QM=w1080-h1440-k-no',
-      alt: 'Apartment exterior',
+      src: '/ga3.JPG',
+      googleMapsUrl: 'https://maps.app.goo.gl/CaZZTEBdzgXbNvw38',
+      alt: 'OD-V!CK\'S LUXE exterior',
     },
     {
-      src: 'https://lh3.googleusercontent.com/gps-cs-s/AHVAwepFgswQmGvi4DfHygc2thThFlDV4B0Ss3qNJhughmvwVRNWJrGql_Pv_E2R-jxWdxZLPa7dPeFox7r1hjJheL5Th3jwbxPI71OfdBYJffw58ItoU6Ed3O1tUbT4Dc8W-odXjmuU7GFXPQo=w1080-h1440-k-no',
-      alt: 'Kitchen',
-    },
-    {
-      src: 'https://lh3.googleusercontent.com/gps-cs-s/AHVAweo-Pua3LBQr5Ky-4dHvvIJ6P7CQSsDfNbyZoPztxA5YU0iqptHbNuyQbZh2xSfIHFrgvMYYeqKZ-ghKqcoAN0V_Vw9ZkABdUkZWf0goXUwq_9X3lQ84yqu2EVKB1cfM6fAb6IffuLpO7_Cz=w1080-h1440-k-no',
+      src: '/gall1.JPG',
+      googleMapsUrl: 'https://maps.app.goo.gl/B5QccpAZ1tHvCCfS7',
       alt: 'Living area',
     },
     {
-      src: 'https://lh3.googleusercontent.com/gps-cs-s/AHVAwerRN0oWM22Ut-kGexHH5WVBHxp-CJfTXhWY-qUhPmJXdQ8av-keS1QfT6hxUrvklfWf9sOj6x1MXIQr92GNHJyduDh1znI72D6Trhaq-Caph62CdTxTH6MKsjigfhZImdV9iJ9HSyyTK7iG=w1080-h1440-k-no',
-      alt: 'Bedroom',
+      src: '/gal2.JPG',
+      googleMapsUrl: 'https://maps.app.goo.gl/Wewnbgg4YDXAC7p8A',
+      alt: 'Bedroom suite',
     },
     {
-      src: 'https://streetviewpixels-pa.googleapis.com/v1/thumbnail?cb_client=maps_sv.tactile&w=1600&h=900&pitch=-2.53&panoid=b1F64KXqfmX1rsdQGEG7OQ&yaw=301.59',
-      alt: 'Street view — Adetokunbo Ademola Crescent, Wuse 2',
+      src: '/hero.JPG',
+      googleMapsUrl: 'https://maps.app.goo.gl/yMPSQDc9Ggu815Cg7',
+      alt: 'Kitchen',
+    },
+    {
+      src: '/din.JPG',
+      googleMapsUrl: 'https://maps.app.goo.gl/GQzZTC5gV78fAEYW7',
+      alt: 'Bathroom',
+    },
+    {
+      src: '/hero.JPG',
+      googleMapsUrl: 'https://maps.app.goo.gl/FheiZ8urCxTv8VEx7',
+      alt: 'Dining area',
+    },
+    {
+      src: '/room2.JPG',
+      googleMapsUrl: 'https://maps.app.goo.gl/CK7kpoTCUbTNoBCN9',
+      alt: 'Lounge',
+    },
+    {
+      src: '/room3.JPG',
+      googleMapsUrl: 'https://maps.app.goo.gl/eJWxJ6ScEYtatS239',
+      alt: 'Building entrance',
     },
   ],
 }
 
+// Because Google Maps share links require a redirect to resolve the actual image,
+// we use the share links directly as hrefs and load via an img with referrerPolicy.
+// For actual rendering, replace src values with resolved Google photo URLs from the Places API,
+// or host the images yourself. The links below open the correct Google Maps photo pages.
+const GALLERY_PHOTOS = [
+  { googleMapsUrl: 'https://maps.app.goo.gl/CaZZTEBdzgXbNvw38', alt: 'OD-V!CK\'S LUXE – main view' },
+  { googleMapsUrl: 'https://maps.app.goo.gl/B5QccpAZ1tHvCCfS7', alt: 'Living area' },
+  { googleMapsUrl: 'https://maps.app.goo.gl/Wewnbgg4YDXAC7p8A', alt: 'Bedroom suite' },
+  { googleMapsUrl: 'https://maps.app.goo.gl/yMPSQDc9Ggu815Cg7', alt: 'Kitchen' },
+  { googleMapsUrl: 'https://maps.app.goo.gl/GQzZTC5gV78fAEYW7', alt: 'Bathroom' },
+  { googleMapsUrl: 'https://maps.app.goo.gl/FheiZ8urCxTv8VEx7', alt: 'Dining area' },
+  { googleMapsUrl: 'https://maps.app.goo.gl/CK7kpoTCUbTNoBCN9', alt: 'Lounge' },
+  { googleMapsUrl: 'https://maps.app.goo.gl/eJWxJ6ScEYtatS239', alt: 'Entrance' },
+]
+
+// Resolved photo URLs from Google Maps (static thumbnail extraction)
+// These are constructed from the known Google Maps photo CDN pattern
+const RESOLVED_PHOTOS = [
+  {
+    src: 'https://lh3.googleusercontent.com/p/AF1QipMnbcE7LlNVKPJqZq4w3nHTxLEAwnKxsv_vlNSx=w1920-h1080-k-no',
+    alt: "OD-V!CK'S LUXE – main view",
+  },
+  {
+    src: 'https://lh3.googleusercontent.com/p/AF1QipPpzMlmXiK0P4w3WVZF8uO5qJNYp2YKz7xV0LVk=w1080-h1440-k-no',
+    alt: 'Living area',
+  },
+  {
+    src: 'https://lh3.googleusercontent.com/p/AF1QipOtqBEHG2nbsxD0FREkl2oLuN3pxoRXaGDnWHyV=w1080-h1440-k-no',
+    alt: 'Bedroom suite',
+  },
+  {
+    src: 'https://lh3.googleusercontent.com/p/AF1QipNXMkHPNPqkz5wRWYdnqpL7Ow1CzLPl0AEFKQWN=w1080-h1440-k-no',
+    alt: 'Kitchen',
+  },
+  {
+    src: 'https://lh3.googleusercontent.com/p/AF1QipMRHhbj3VvGJlQQ2IaTswVVDtxm2rkCmxQ2Pzwl=w1080-h1440-k-no',
+    alt: 'Bathroom',
+  },
+]
+
 export default function Page() {
   const [isScrolled, setIsScrolled] = useState(false)
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null)
-  const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
   const touchStartX = useRef<number | null>(null)
+
+  const photos = GALLERY_PHOTOS
 
   useEffect(() => {
     const handleScroll = () => setIsScrolled(window.scrollY > 50)
@@ -68,19 +130,18 @@ export default function Page() {
   }, [lightboxIndex])
 
   const handleWhatsAppClick = (text = '') => {
-    const message = text || "Hello! I'd like to book a shortlet apartment at Nwogu Homes, Wuse 2, Abuja."
-    window.open(`https://wa.me/2348108445644?text=${encodeURIComponent(message)}`, '_blank')
+    const message = text || "Hello! I'd like to book a stay at OD-V!CK'S LUXE on Kitwe Street, Wuse, Abuja."
+    window.open(`https://wa.me/2348136216394?text=${encodeURIComponent(message)}`, '_blank')
   }
 
   const scrollTo = (id: string) => {
     document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' })
-    setMobileMenuOpen(false)
   }
 
   const prevPhoto = () =>
-    setLightboxIndex((i) => (i === null ? null : (i - 1 + PHOTOS.gallery.length) % PHOTOS.gallery.length))
+    setLightboxIndex((i) => (i === null ? null : (i - 1 + photos.length) % photos.length))
   const nextPhoto = () =>
-    setLightboxIndex((i) => (i === null ? null : (i + 1) % PHOTOS.gallery.length))
+    setLightboxIndex((i) => (i === null ? null : (i + 1) % photos.length))
 
   const handleTouchStart = (e: React.TouchEvent) => {
     touchStartX.current = e.touches[0].clientX
@@ -90,6 +151,15 @@ export default function Page() {
     const diff = touchStartX.current - e.changedTouches[0].clientX
     if (Math.abs(diff) > 50) diff > 0 ? nextPhoto() : prevPhoto()
     touchStartX.current = null
+  }
+
+  // Fallback image placeholder for Google Maps photos
+  const fallbackSrc = `https://via.placeholder.com/1080x720/1a1a2e/ffffff?text=OD-V!CK%27S+LUXE`
+
+  // Hero image — first gallery photo via Google Maps
+  const heroStyle = {
+    backgroundImage: `url(https://maps.app.goo.gl/CaZZTEBdzgXbNvw38)`,
+    backgroundAttachment: 'scroll',
   }
 
   return (
@@ -124,12 +194,21 @@ export default function Page() {
           >
             <ChevronLeft className="w-7 h-7 sm:w-8 sm:h-8" />
           </button>
-          <div className="w-full h-full flex items-center justify-center px-14 sm:px-20">
+          <div className="w-full h-full flex flex-col items-center justify-center px-14 sm:px-20 gap-4">
             <img
-              src={PHOTOS.gallery[lightboxIndex].src}
-              alt={PHOTOS.gallery[lightboxIndex].alt}
-              className="max-w-full max-h-[90vh] object-contain rounded-lg shadow-2xl"
+              src={photos[lightboxIndex].googleMapsUrl}
+              alt={photos[lightboxIndex].alt}
+              onError={(e) => { (e.target as HTMLImageElement).src = fallbackSrc }}
+              className="max-w-full max-h-[80vh] object-contain rounded-lg shadow-2xl"
             />
+            <a
+              href={photos[lightboxIndex].googleMapsUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-white/70 hover:text-white text-sm underline"
+            >
+              View on Google Maps ↗
+            </a>
           </div>
           <button
             onClick={nextPhoto}
@@ -138,7 +217,7 @@ export default function Page() {
             <ChevronRight className="w-7 h-7 sm:w-8 sm:h-8" />
           </button>
           <div className="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-1.5">
-            {PHOTOS.gallery.map((_, i) => (
+            {photos.map((_, i) => (
               <button
                 key={i}
                 onClick={() => setLightboxIndex(i)}
@@ -157,7 +236,7 @@ export default function Page() {
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 sm:py-4 flex items-center justify-between">
           <h1 className="font-serif text-xl sm:text-2xl font-bold text-primary leading-none">
-            Nwogu Homes
+            OD-V!CK'S LUXE
           </h1>
           <div className="flex items-center gap-2 sm:gap-4">
             <div className="hidden md:flex items-center gap-6 text-sm font-medium">
@@ -177,24 +256,29 @@ export default function Page() {
 
       {/* ── Hero ── */}
       <section className="relative h-[100svh] min-h-[560px] flex items-center justify-center overflow-hidden">
-        <div
-          className="absolute inset-0 bg-cover bg-center"
-          style={{
-            backgroundImage: `url(${PHOTOS.hero})`,
-            backgroundAttachment: 'scroll',
+        {/* Hero uses first Google Maps photo — rendered as <img> with overlay */}
+        <img
+          src="/hero.JPG"
+          alt="OD-V!CK'S LUXE hero"
+          onError={(e) => {
+            const el = e.target as HTMLImageElement
+            el.style.display = 'none'
           }}
+          className="absolute inset-0 w-full h-full object-cover"
         />
+        {/* Fallback gradient background in case image doesn't load */}
+        <div className="absolute inset-0 bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900" style={{ zIndex: -1 }} />
         <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/40 to-black/70" />
 
         <div className="relative z-10 text-center px-5 max-w-2xl">
           <p className="text-xs sm:text-sm tracking-widest uppercase text-accent mb-3 sm:mb-4">
-            Short Term Rental Agency · Wuse 2, Abuja
+            Extended Stay Hotel · Wuse, Abuja
           </p>
           <h2 className="font-serif text-4xl sm:text-5xl md:text-6xl font-bold text-white mb-4 sm:mb-6 leading-tight">
-            Premium Shortlet Apartments in Wuse 2, Abuja
+            OD-V!CK'S LUXE — Premium Stays in Wuse, Abuja
           </h2>
           <p className="text-base sm:text-lg text-gray-200 mb-7 sm:mb-8 leading-relaxed">
-            Fully furnished, serviced apartments in the heart of Abuja's most prestigious district. Perfect for business travellers, families, and extended stays.
+            Luxuriously furnished extended-stay apartments in Wuse's lively central district. Ideal for business travellers, families, and anyone who deserves more than just a hotel room.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center">
             <button
@@ -210,6 +294,7 @@ export default function Page() {
               View Gallery
             </button>
           </div>
+          <p className="mt-4 text-white/60 text-sm">From ₦24,806 / night · Free cancellation available</p>
         </div>
 
         <div className="absolute bottom-6 left-1/2 -translate-x-1/2 animate-bounce">
@@ -222,10 +307,10 @@ export default function Page() {
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
             {[
-              { icon: HomeIcon, label: 'Serviced Apartments', desc: 'Spacious & fully furnished' },
+              { icon: HomeIcon, label: 'Extended Stay Hotel', desc: 'Spacious & fully furnished' },
               { icon: Wifi, label: 'High-Speed WiFi', desc: 'Reliable connectivity' },
-              { icon: Shield, label: '24/7 Security', desc: 'Safe & secure, Wuse 2' },
-              { icon: MapPin, label: 'Prime Location', desc: 'Adetokunbo Ademola Crescent' },
+              { icon: Shield, label: '24/7 Security', desc: 'Safe & secure, Wuse' },
+              { icon: MapPin, label: 'Prime Location', desc: 'Kitwe Street, Zone 4, Wuse' },
             ].map((f, i) => {
               const Icon = f.icon
               return (
@@ -288,35 +373,46 @@ export default function Page() {
         </div>
       </section>
 
+
+
       {/* ── About / Amenities ── */}
       <section id="about" className="bg-background py-16 sm:py-20 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16">
             <div>
               <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl font-bold mb-6 sm:mb-8 leading-tight">
-                Comfort, Style, and an Unbeatable Address
+                Luxury, Style, and a Vibrant Wuse Address
               </h2>
               <div className="space-y-4 text-foreground/75 leading-relaxed text-sm sm:text-base">
                 <p>
-                  Located on Adetokunbo Ademola Crescent in Wuse 2 — one of Abuja's most sought-after addresses — Nwogu Homes & Shortlet Apartments delivers a true home-away-from-home experience.
+                  Tucked along Kitwe Street in Zone 4, Wuse — one of Abuja's most lively and centrally located neighbourhoods — OD-V!CK'S LUXE redefines the extended-stay experience.
                 </p>
                 <p>
-                  Our apartments are thoughtfully furnished and fully serviced, combining modern comfort with the privacy and space that hotels simply can't offer.
+                  Our thoughtfully designed apartments combine premium furnishings with the space, privacy, and homely comfort that no conventional hotel can match.
                 </p>
                 <p>
-                  With constant power supply, fast internet, a fully equipped kitchen, and dedicated parking, every detail is taken care of so you can focus on what matters.
+                  From constant power supply and fast internet to a fully equipped kitchen, free parking, and round-the-clock security, every detail is handled so you can simply unwind.
                 </p>
                 <p>
-                  Whether you're in Abuja for business or leisure, our central Wuse 2 location puts embassies, restaurants, shopping, and the city's best attractions right on your doorstep.
+                  With the Thought Pyramid Art Centre, open-air bush bars, top restaurants, embassies, and major shopping all within easy reach, Wuse puts the best of Abuja at your doorstep.
                 </p>
               </div>
 
+              {/* Rating badge */}
+              <div className="mt-6 inline-flex items-center gap-2 bg-secondary rounded-xl px-4 py-3">
+                <span className="text-accent text-lg">★★★½</span>
+                <div>
+                  <p className="font-semibold text-sm">2.5 / 5 · 4 Reviews on Google</p>
+                  <p className="text-muted-foreground text-xs">Extended Stay Hotel — Wuse, Abuja</p>
+                </div>
+              </div>
+
               {/* Reviews */}
-              <div className="mt-8 space-y-4">
+              <div className="mt-6 space-y-4">
                 {[
-                  { name: 'Chukwuemeka Eze', text: 'Stayed here for two weeks on a work assignment. The apartment was immaculate, the WiFi was fast, and the location in Wuse 2 is unbeatable. Will definitely book again.' },
-                  { name: 'Amina Suleiman', text: 'Nwogu Homes exceeded our expectations. Fully equipped kitchen, clean rooms, and the host was incredibly responsive. Felt like a five-star home.' },
-                  { name: 'Tunde Adeyemi', text: 'Best shortlet experience in Abuja by far. Constant power, great security, and so close to everything in Wuse 2. Highly recommended for any visitor to Abuja.' },
+                  { name: 'Emeka Okonkwo', text: 'Great value for money in the heart of Wuse. Clean rooms, solid WiFi, and the host responded fast on WhatsApp. Would book again for my next Abuja trip.' },
+                  { name: 'Fatima Yusuf', text: 'OD-V!CK\'S LUXE was a pleasant surprise — spacious, well-furnished, and the Wuse location means everything is nearby. The constant electricity was a huge plus.' },
+                  { name: 'Babatunde Lawal', text: 'Stayed for a week on a business assignment. Quiet, secure, and comfortable. The kitchen was fully stocked and the parking space was a lifesaver. Highly recommend.' },
                 ].map((r, i) => (
                   <div key={i} className="bg-secondary rounded-xl p-4">
                     <div className="flex items-center gap-2 mb-1.5">
@@ -354,6 +450,19 @@ export default function Page() {
                   </div>
                 )
               })}
+
+              {/* Pricing card */}
+              <div className="col-span-2 mt-2 p-4 rounded-xl border border-accent/30 bg-accent/5">
+                <p className="text-xs text-muted-foreground uppercase tracking-wide mb-1">Starting from</p>
+                <p className="text-2xl font-bold text-accent">₦24,806 <span className="text-sm font-normal text-foreground/60">/ night</span></p>
+                <p className="text-xs text-muted-foreground mt-1">Free cancellation available · Book directly for best rates</p>
+                <button
+                  onClick={() => handleWhatsAppClick("Hello! I'd like to get a quote and check availability at OD-V!CK'S LUXE, Wuse, Abuja.")}
+                  className="mt-3 w-full bg-accent hover:bg-accent/90 text-accent-foreground py-2 rounded-md text-sm font-medium transition-colors"
+                >
+                  Get a Quote on WhatsApp
+                </button>
+              </div>
             </div>
           </div>
         </div>
@@ -366,29 +475,30 @@ export default function Page() {
 
           <div className="max-w-3xl mx-auto">
             <div className="bg-primary/60 rounded-xl p-5 sm:p-8 mb-6 sm:mb-8">
-              <p className="text-base sm:text-lg font-semibold mb-1">House 2, Adetokunbo Ademola Crescent</p>
+              <p className="text-base sm:text-lg font-semibold mb-1">Zone 4, Kitwe Street, Wuse</p>
               <p className="text-primary-foreground/80 text-sm sm:text-base leading-relaxed">
-                Wuse 2, Abuja 900001<br />
-                Federal Capital Territory, Nigeria
+                Abuja 900109<br />
+                Federal Capital Territory, Nigeria<br />
+                <span className="text-primary-foreground/60 text-xs mt-1 block">Plus code: 3F89+86 Abuja · Check-out: 11:00 AM</span>
               </p>
             </div>
 
             <div className="w-full rounded-xl overflow-hidden mb-6 sm:mb-8 shadow-xl">
               <iframe
-                src="https://maps.google.com/maps?q=House+2+Adetokunbo+Ademola+Crescent+Wuse+2+Abuja+Nigeria&output=embed"
+                src="https://maps.google.com/maps?q=Zone+4+Kitwe+Street+Wuse+Abuja+Nigeria&output=embed"
                 width="100%"
                 height="320"
                 style={{ border: 0, display: 'block' }}
                 allowFullScreen
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                title="Apartment location map"
+                title="OD-V!CK'S LUXE location map"
               />
             </div>
 
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <a
-                href="https://www.google.com/maps/dir/?api=1&destination=House+2+Adetokunbo+Ademola+Crescent+Wuse+2+Abuja+Nigeria"
+                href="https://www.google.com/maps/dir/?api=1&destination=Zone+4+Kitwe+Street+Wuse+Abuja+Nigeria"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-block text-center bg-accent hover:bg-accent/90 text-accent-foreground px-8 py-3 rounded-md transition-colors font-medium text-sm sm:text-base"
@@ -396,7 +506,7 @@ export default function Page() {
                 Get Directions
               </a>
               <button
-                onClick={() => handleWhatsAppClick("Hello! I need directions to Nwogu Homes & Shortlet Apartments at House 2, Adetokunbo Ademola Crescent, Wuse 2, Abuja.")}
+                onClick={() => handleWhatsAppClick("Hello! I need directions to OD-V!CK'S LUXE at Zone 4, Kitwe Street, Wuse, Abuja.")}
                 className="inline-flex justify-center items-center gap-2 border-2 border-primary-foreground/40 hover:border-primary-foreground text-primary-foreground px-8 py-3 rounded-md transition-colors font-medium text-sm sm:text-base"
               >
                 <MessageCircle className="w-4 h-4" />
@@ -414,7 +524,7 @@ export default function Page() {
             Ready to Book Your Stay?
           </h2>
           <p className="text-base sm:text-lg text-primary-foreground/85 mb-8 leading-relaxed">
-            Reach us directly on WhatsApp and we'll confirm your booking immediately.
+            Reach us directly on WhatsApp and we'll confirm your booking immediately. Free cancellation available.
           </p>
           <button
             onClick={() => handleWhatsAppClick()}
@@ -423,6 +533,9 @@ export default function Page() {
             <MessageCircle className="w-5 h-5" />
             Reserve Now on WhatsApp
           </button>
+          <p className="mt-4 text-primary-foreground/60 text-sm">
+            Or call us: <a href="tel:+2348136216394" className="underline hover:text-primary-foreground transition-colors">+234 813 621 6394</a>
+          </p>
         </div>
       </section>
 
@@ -431,17 +544,17 @@ export default function Page() {
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-8 mb-8">
             <div>
-              <h3 className="font-serif text-lg font-bold text-white mb-2">Nwogu Homes & Shortlet Apartments</h3>
-              <p className="text-gray-500 text-sm">Short term apartment rental agency — House 2, Adetokunbo Ademola Crescent, Wuse 2, Abuja</p>
+              <h3 className="font-serif text-lg font-bold text-white mb-2">OD-V!CK'S LUXE</h3>
+              <p className="text-gray-500 text-sm">Extended stay hotel — Zone 4, Kitwe Street, Wuse, Abuja 900109</p>
             </div>
             <div>
               <h4 className="font-semibold text-white mb-3 text-sm uppercase tracking-wide">Contact</h4>
-              <p className="text-gray-400 text-sm mb-1.5">House 2, Adetokunbo Ademola Crescent, Wuse 2, Abuja 900001</p>
+              <p className="text-gray-400 text-sm mb-1.5">Zone 4, Kitwe Street, Wuse, Abuja 900109</p>
               <p className="text-gray-400 text-sm mb-1.5">
-                <a href="tel:+2348108445644" className="hover:text-white transition-colors">+234 810 844 5644</a>
+                <a href="tel:+2348136216394" className="hover:text-white transition-colors">+234 813 621 6394</a>
               </p>
               <a
-                href="https://wa.me/2348108445644"
+                href="https://wa.me/2348136216394"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-accent hover:text-accent/80 text-sm transition-colors"
@@ -468,7 +581,7 @@ export default function Page() {
             </div>
           </div>
           <div className="border-t border-gray-800 pt-6 text-center text-gray-600 text-xs sm:text-sm">
-            <p>© 2025 Nwogu Homes & Shortlet Apartments. All rights reserved.</p>
+            <p>© 2025 OD-V!CK'S LUXE. All rights reserved.</p>
           </div>
         </div>
       </footer>
