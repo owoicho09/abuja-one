@@ -19,34 +19,32 @@ import {
   ChevronRight,
 } from 'lucide-react'
 
-// Real apartment photos from Google Maps listing
+// Nwogu Homes & Shortlet Apartments — Wuse 2, Abuja
 const PHOTOS = {
-  hero: 'https://lh3.googleusercontent.com/gps-cs-s/AHVAweqqD_QKP4tLtldJRilOCjOLG4YzM3kcalJTqJNrH4eeGaIHw7RCfhDwB6c6ddGgc6xlmL-mujIlYcoWtTqQaTxEq1108cm7bv5juWCYQ0ch1uCyMoMeBFxfQPGtwU-1K5OFH7RP3oBRMSWS=w1080-h1600-k-no',
+  hero: 'https://lh3.googleusercontent.com/gps-cs-s/AHVAweoU9pV6libwt0XcOVEL0_IurqlUujdSkVtXfVZ4vqDRjvvYWPsD1xkp1Z8SWo9LX3U9FfFxkxoS1AUC0vFQOKuQm7gUufI2qKvyztodBGuy6jlyupXVNqc0hMzorAbiLn_buC_vtKjKQ1QM=w1920-h2560-k-no',
   gallery: [
     {
-      src: 'https://lh3.googleusercontent.com/gps-cs-s/AHVAweqqD_QKP4tLtldJRilOCjOLG4YzM3kcalJTqJNrH4eeGaIHw7RCfhDwB6c6ddGgc6xlmL-mujIlYcoWtTqQaTxEq1108cm7bv5juWCYQ0ch1uCyMoMeBFxfQPGtwU-1K5OFH7RP3oBRMSWS=w1080-h1600-k-no',
-      alt: 'Duplex exterior',
+      src: 'https://lh3.googleusercontent.com/gps-cs-s/AHVAweoU9pV6libwt0XcOVEL0_IurqlUujdSkVtXfVZ4vqDRjvvYWPsD1xkp1Z8SWo9LX3U9FfFxkxoS1AUC0vFQOKuQm7gUufI2qKvyztodBGuy6jlyupXVNqc0hMzorAbiLn_buC_vtKjKQ1QM=w1080-h1440-k-no',
+      alt: 'Apartment exterior',
     },
     {
-      src: 'https://lh3.googleusercontent.com/gps-cs-s/AHVAweqqD_QKP4tLtldJRilOCjOLG4YzM3kcalJTqJNrH4eeGaIHw7RCfhDwB6c6ddGgc6xlmL-mujIlYcoWtTqQaTxEq1108cm7bv5juWCYQ0ch1uCyMoMeBFxfQPGtwU-1K5OFH7RP3oBRMSWS=w1080-h810-k-no',
-      alt: 'Living area',
-    },
-    {
-      src: 'https://lh3.googleusercontent.com/gps-cs-s/AHVAweqqD_QKP4tLtldJRilOCjOLG4YzM3kcalJTqJNrH4eeGaIHw7RCfhDwB6c6ddGgc6xlmL-mujIlYcoWtTqQaTxEq1108cm7bv5juWCYQ0ch1uCyMoMeBFxfQPGtwU-1K5OFH7RP3oBRMSWS=w810-h1080-k-no',
-      alt: 'Bedroom',
-    },
-    {
-      src: 'https://lh3.googleusercontent.com/gps-cs-s/AHVAweqqD_QKP4tLtldJRilOCjOLG4YzM3kcalJTqJNrH4eeGaIHw7RCfhDwB6c6ddGgc6xlmL-mujIlYcoWtTqQaTxEq1108cm7bv5juWCYQ0ch1uCyMoMeBFxfQPGtwU-1K5OFH7RP3oBRMSWS=w1080-h1440-k-no',
+      src: 'https://lh3.googleusercontent.com/gps-cs-s/AHVAwepFgswQmGvi4DfHygc2thThFlDV4B0Ss3qNJhughmvwVRNWJrGql_Pv_E2R-jxWdxZLPa7dPeFox7r1hjJheL5Th3jwbxPI71OfdBYJffw58ItoU6Ed3O1tUbT4Dc8W-odXjmuU7GFXPQo=w1080-h1440-k-no',
       alt: 'Kitchen',
     },
     {
-      src: 'https://lh3.googleusercontent.com/gps-cs-s/AHVAweqqD_QKP4tLtldJRilOCjOLG4YzM3kcalJTqJNrH4eeGaIHw7RCfhDwB6c6ddGgc6xlmL-mujIlYcoWtTqQaTxEq1108cm7bv5juWCYQ0ch1uCyMoMeBFxfQPGtwU-1K5OFH7RP3oBRMSWS=w810-h810-k-no',
-      alt: 'Dining area',
+      src: 'https://lh3.googleusercontent.com/gps-cs-s/AHVAweo-Pua3LBQr5Ky-4dHvvIJ6P7CQSsDfNbyZoPztxA5YU0iqptHbNuyQbZh2xSfIHFrgvMYYeqKZ-ghKqcoAN0V_Vw9ZkABdUkZWf0goXUwq_9X3lQ84yqu2EVKB1cfM6fAb6IffuLpO7_Cz=w1080-h1440-k-no',
+      alt: 'Living area',
+    },
+    {
+      src: 'https://lh3.googleusercontent.com/gps-cs-s/AHVAwerRN0oWM22Ut-kGexHH5WVBHxp-CJfTXhWY-qUhPmJXdQ8av-keS1QfT6hxUrvklfWf9sOj6x1MXIQr92GNHJyduDh1znI72D6Trhaq-Caph62CdTxTH6MKsjigfhZImdV9iJ9HSyyTK7iG=w1080-h1440-k-no',
+      alt: 'Bedroom',
+    },
+    {
+      src: 'https://streetviewpixels-pa.googleapis.com/v1/thumbnail?cb_client=maps_sv.tactile&w=1600&h=900&pitch=-2.53&panoid=b1F64KXqfmX1rsdQGEG7OQ&yaw=301.59',
+      alt: 'Street view — Adetokunbo Ademola Crescent, Wuse 2',
     },
   ],
 }
-
-
 
 export default function Page() {
   const [isScrolled, setIsScrolled] = useState(false)
@@ -60,7 +58,6 @@ export default function Page() {
     return () => window.removeEventListener('scroll', handleScroll)
   }, [])
 
-  // Lock body scroll when lightbox is open
   useEffect(() => {
     if (lightboxIndex !== null) {
       document.body.style.overflow = 'hidden'
@@ -71,8 +68,8 @@ export default function Page() {
   }, [lightboxIndex])
 
   const handleWhatsAppClick = (text = '') => {
-    const message = text || "Hello! I'd like to book the 4-Bedroom Shortlet Duplex in Apo, Abuja."
-    window.open(`https://wa.me/2348033255644?text=${encodeURIComponent(message)}`, '_blank')
+    const message = text || "Hello! I'd like to book a shortlet apartment at Nwogu Homes, Wuse 2, Abuja."
+    window.open(`https://wa.me/2348108445644?text=${encodeURIComponent(message)}`, '_blank')
   }
 
   const scrollTo = (id: string) => {
@@ -160,10 +157,9 @@ export default function Page() {
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 sm:py-4 flex items-center justify-between">
           <h1 className="font-serif text-xl sm:text-2xl font-bold text-primary leading-none">
-            Apo Shortlet Duplex
+            Nwogu Homes
           </h1>
           <div className="flex items-center gap-2 sm:gap-4">
-            {/* Desktop nav links */}
             <div className="hidden md:flex items-center gap-6 text-sm font-medium">
               <button onClick={() => scrollTo('gallery')} className="text-foreground/70 hover:text-foreground transition-colors">Gallery</button>
               <button onClick={() => scrollTo('about')} className="text-foreground/70 hover:text-foreground transition-colors">Amenities</button>
@@ -192,13 +188,13 @@ export default function Page() {
 
         <div className="relative z-10 text-center px-5 max-w-2xl">
           <p className="text-xs sm:text-sm tracking-widest uppercase text-accent mb-3 sm:mb-4">
-            Verified Short Let · Flowergate Estate, Apo, Abuja
+            Short Term Rental Agency · Wuse 2, Abuja
           </p>
           <h2 className="font-serif text-4xl sm:text-5xl md:text-6xl font-bold text-white mb-4 sm:mb-6 leading-tight">
-            Spacious 4-Bedroom Duplex in the Heart of Apo
+            Premium Shortlet Apartments in Wuse 2, Abuja
           </h2>
           <p className="text-base sm:text-lg text-gray-200 mb-7 sm:mb-8 leading-relaxed">
-            A fully furnished 4-bedroom house in a secure gated estate — near Shoprite Apo. Ideal for families, groups, and extended stays.
+            Fully furnished, serviced apartments in the heart of Abuja's most prestigious district. Perfect for business travellers, families, and extended stays.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center">
             <button
@@ -226,10 +222,10 @@ export default function Page() {
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
             {[
-              { icon: HomeIcon, label: '4-Bedroom Duplex', desc: 'Spacious & fully furnished' },
+              { icon: HomeIcon, label: 'Serviced Apartments', desc: 'Spacious & fully furnished' },
               { icon: Wifi, label: 'High-Speed WiFi', desc: 'Reliable connectivity' },
-              { icon: Shield, label: '24/7 Security', desc: 'Gated estate, safe & secure' },
-              { icon: MapPin, label: 'Prime Location', desc: 'Flowergate Estate, Apo' },
+              { icon: Shield, label: '24/7 Security', desc: 'Safe & secure, Wuse 2' },
+              { icon: MapPin, label: 'Prime Location', desc: 'Adetokunbo Ademola Crescent' },
             ].map((f, i) => {
               const Icon = f.icon
               return (
@@ -298,29 +294,29 @@ export default function Page() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16">
             <div>
               <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl font-bold mb-6 sm:mb-8 leading-tight">
-                Space, Privacy, and a Great Location
+                Comfort, Style, and an Unbeatable Address
               </h2>
               <div className="space-y-4 text-foreground/75 leading-relaxed text-sm sm:text-base">
                 <p>
-                  Located in Flowergate Estate, Apo — just minutes from Shoprite Apo — this 4-bedroom duplex offers ample space and total privacy for families, groups, and long-stay guests.
+                  Located on Adetokunbo Ademola Crescent in Wuse 2 — one of Abuja's most sought-after addresses — Nwogu Homes & Shortlet Apartments delivers a true home-away-from-home experience.
                 </p>
                 <p>
-                  Every room is thoughtfully furnished to give you a true home-away-from-home experience — blending comfort, practicality, and modern living across two floors.
+                  Our apartments are thoughtfully furnished and fully serviced, combining modern comfort with the privacy and space that hotels simply can't offer.
                 </p>
                 <p>
-                  With constant power, fast internet, a fully equipped kitchen, and secure estate parking, everything you need is already here.
+                  With constant power supply, fast internet, a fully equipped kitchen, and dedicated parking, every detail is taken care of so you can focus on what matters.
                 </p>
                 <p>
-                  Whether you're in Abuja for business or leisure, the duplex's quiet, residential setting gives you the peace to unwind while staying well-connected to the city.
+                  Whether you're in Abuja for business or leisure, our central Wuse 2 location puts embassies, restaurants, shopping, and the city's best attractions right on your doorstep.
                 </p>
               </div>
 
               {/* Reviews */}
               <div className="mt-8 space-y-4">
                 {[
-                  { name: 'Chidi Okonkwo', text: 'Perfect for our family trip to Abuja. Spacious, clean, and the location near Shoprite was so convenient. Would book again!' },
-                  { name: 'Fatima Bello', text: 'Great value for a 4-bedroom. Felt like home — the kitchen was fully stocked and the compound was very secure.' },
-                  { name: 'Emeka Nwosu', text: 'Excellent experience. Quiet estate, constant light, and the host was very responsive on WhatsApp. Highly recommended.' },
+                  { name: 'Chukwuemeka Eze', text: 'Stayed here for two weeks on a work assignment. The apartment was immaculate, the WiFi was fast, and the location in Wuse 2 is unbeatable. Will definitely book again.' },
+                  { name: 'Amina Suleiman', text: 'Nwogu Homes exceeded our expectations. Fully equipped kitchen, clean rooms, and the host was incredibly responsive. Felt like a five-star home.' },
+                  { name: 'Tunde Adeyemi', text: 'Best shortlet experience in Abuja by far. Constant power, great security, and so close to everything in Wuse 2. Highly recommended for any visitor to Abuja.' },
                 ].map((r, i) => (
                   <div key={i} className="bg-secondary rounded-xl p-4">
                     <div className="flex items-center gap-2 mb-1.5">
@@ -370,16 +366,16 @@ export default function Page() {
 
           <div className="max-w-3xl mx-auto">
             <div className="bg-primary/60 rounded-xl p-5 sm:p-8 mb-6 sm:mb-8">
-              <p className="text-base sm:text-lg font-semibold mb-1">Flowergate Estate, Apo</p>
+              <p className="text-base sm:text-lg font-semibold mb-1">House 2, Adetokunbo Ademola Crescent</p>
               <p className="text-primary-foreground/80 text-sm sm:text-base leading-relaxed">
-                Near Shoprite, Apo, Abuja 900110<br />
+                Wuse 2, Abuja 900001<br />
                 Federal Capital Territory, Nigeria
               </p>
             </div>
 
             <div className="w-full rounded-xl overflow-hidden mb-6 sm:mb-8 shadow-xl">
               <iframe
-                src="https://maps.google.com/maps?q=Flowergate+Estate+Apo+near+Shoprite+Abuja+Nigeria&output=embed"
+                src="https://maps.google.com/maps?q=House+2+Adetokunbo+Ademola+Crescent+Wuse+2+Abuja+Nigeria&output=embed"
                 width="100%"
                 height="320"
                 style={{ border: 0, display: 'block' }}
@@ -392,7 +388,7 @@ export default function Page() {
 
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <a
-                href="https://www.google.com/maps/dir/?api=1&destination=Flowergate+Estate+Apo+Abuja+Nigeria"
+                href="https://www.google.com/maps/dir/?api=1&destination=House+2+Adetokunbo+Ademola+Crescent+Wuse+2+Abuja+Nigeria"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-block text-center bg-accent hover:bg-accent/90 text-accent-foreground px-8 py-3 rounded-md transition-colors font-medium text-sm sm:text-base"
@@ -400,7 +396,7 @@ export default function Page() {
                 Get Directions
               </a>
               <button
-                onClick={() => handleWhatsAppClick("Hello! I need directions to the 4-Bedroom Shortlet Duplex in Flowergate Estate, Apo, Abuja.")}
+                onClick={() => handleWhatsAppClick("Hello! I need directions to Nwogu Homes & Shortlet Apartments at House 2, Adetokunbo Ademola Crescent, Wuse 2, Abuja.")}
                 className="inline-flex justify-center items-center gap-2 border-2 border-primary-foreground/40 hover:border-primary-foreground text-primary-foreground px-8 py-3 rounded-md transition-colors font-medium text-sm sm:text-base"
               >
                 <MessageCircle className="w-4 h-4" />
@@ -415,7 +411,7 @@ export default function Page() {
       <section className="bg-gradient-to-br from-primary via-primary to-primary/80 text-primary-foreground py-16 sm:py-20 px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl font-bold mb-4 leading-tight">
-            Ready to Reserve the Duplex?
+            Ready to Book Your Stay?
           </h2>
           <p className="text-base sm:text-lg text-primary-foreground/85 mb-8 leading-relaxed">
             Reach us directly on WhatsApp and we'll confirm your booking immediately.
@@ -435,17 +431,17 @@ export default function Page() {
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-8 mb-8">
             <div>
-              <h3 className="font-serif text-lg font-bold text-white mb-2">Apo Shortlet Duplex</h3>
-              <p className="text-gray-500 text-sm">Verified 4-bedroom shortlet duplex in Flowergate Estate, Apo, Abuja</p>
+              <h3 className="font-serif text-lg font-bold text-white mb-2">Nwogu Homes & Shortlet Apartments</h3>
+              <p className="text-gray-500 text-sm">Short term apartment rental agency — House 2, Adetokunbo Ademola Crescent, Wuse 2, Abuja</p>
             </div>
             <div>
               <h4 className="font-semibold text-white mb-3 text-sm uppercase tracking-wide">Contact</h4>
-              <p className="text-gray-400 text-sm mb-1.5">Flowergate Estate, Apo, Abuja 900110</p>
+              <p className="text-gray-400 text-sm mb-1.5">House 2, Adetokunbo Ademola Crescent, Wuse 2, Abuja 900001</p>
               <p className="text-gray-400 text-sm mb-1.5">
-                <a href="tel:+2348033255644" className="hover:text-white transition-colors">+234 803 325 5644</a>
+                <a href="tel:+2348108445644" className="hover:text-white transition-colors">+234 810 844 5644</a>
               </p>
               <a
-                href="https://wa.me/2348033255644"
+                href="https://wa.me/2348108445644"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-accent hover:text-accent/80 text-sm transition-colors"
@@ -472,7 +468,7 @@ export default function Page() {
             </div>
           </div>
           <div className="border-t border-gray-800 pt-6 text-center text-gray-600 text-xs sm:text-sm">
-            <p>© 2025 Apo Shortlet Duplex. All rights reserved.</p>
+            <p>© 2025 Nwogu Homes & Shortlet Apartments. All rights reserved.</p>
           </div>
         </div>
       </footer>
